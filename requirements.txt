@@ -1,0 +1,9 @@
+ezdxf>=1.1.2,<1.2; python_version < "3.9"
+ezdxf>=1.4.0,<1.4.1; python_version >= "3.9" and python_version < "3.10"
+ezdxf>=1.4.4,<2.0; python_version >= "3.10"
+tomli>=2.0; python_version < "3.11"
+
+# REST 服务为可选入口；离线桌面/命令行不依赖这些包。
+fastapi>=0.110,<0.116
+uvicorn[standard]>=0.29,<0.35
+python-multipart>=0.0.9,<1.0

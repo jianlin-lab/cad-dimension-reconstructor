@@ -1,0 +1,21 @@
+[processing]
+target_layer = "Dim_Reconstruct_Layer"
+association_tolerance = 1.0
+cluster_radius_factor = 8.0
+orphan_only = true
+min_confidence = 0.60
+
+[dwg]
+# auto / oda / libredwg
+backend = "auto"
+# 安装 ODA File Converter 后可填写完整路径；留空时自动搜索常见位置。
+oda_executable = ""
+# 默认 source：按输入 DWG 的六字节签名沿用原文件代际。
+# 仅在确需有意转换时改为 ACAD2007 / ACAD2010 / ACAD2013 / ACAD2018。
+output_version = "source"
+libredwg_dwg2dxf = ""
+libredwg_dxf2dwg = ""
+
+[audit]
+log_directory = "logs"
+retention_days = 180

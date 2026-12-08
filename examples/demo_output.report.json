@@ -1,0 +1,668 @@
+{
+  "input_path": "demo_input.dxf",
+  "output_path": "demo_output.dxf",
+  "success": true,
+  "options": {
+    "target_layer": "Dim_Reconstruct_Layer",
+    "association_tolerance": 1.0,
+    "cluster_radius_factor": 8.0,
+    "orphan_only": true,
+    "min_confidence": 0.6
+  },
+  "results": [
+    {
+      "source_handles": [
+        "C5"
+      ],
+      "source_entity_type": "DIMENSION",
+      "source_type": "native",
+      "kind": "ordinate",
+      "bbox": [
+        75.60011494726592,
+        -536.1954847156194,
+        550.0,
+        100.0
+      ],
+      "measurement_points": [
+        [
+          550.0,
+          100.0,
+          0.0
+        ],
+        [
+          506.8900462271379,
+          70.9219690195211,
+          0.0
+        ]
+      ],
+      "value": -43.10995377286213,
+      "tolerance": null,
+      "is_orphan": true,
+      "confidence": 0.99,
+      "text": "-43.1099537729",
+      "source_is_insert": false,
+      "reconstructed_block": "DIM_RECON_ORDINATE_C5",
+      "error": null,
+      "metadata": {
+        "dxf_dimtype": 102,
+        "dimension_base_type": 6,
+        "raw_measurement": -43.10995377286213,
+        "dimension_scale_factor": 1.0,
+        "scaled_measurement": -43.10995377286213,
+        "target_layer": "Dim_Reconstruct_Layer",
+        "output_layer": "Dim_Reconstruct_Layer",
+        "point_roles": [
+          "origin",
+          "feature"
+        ],
+        "association_alternate_points": [
+          [
+            565.2033286455824,
+            50.27215268992218,
+            0.0
+          ]
+        ],
+        "association": {
+          "matched": 0,
+          "required": 1,
+          "nearest_distances": [
+            469.313072799493
+          ],
+          "tolerance": 1.0,
+          "reason": "measurement_point_not_on_geometry"
+        }
+      },
+      "classification": "ordinate",
+      "measurement": -43.10995377286213,
+      "native": true
+    },
+    {
+      "source_handles": [
+        "B5"
+      ],
+      "source_entity_type": "DIMENSION",
+      "source_type": "native",
+      "kind": "angular",
+      "bbox": [
+        399.8615498298394,
+        52.669634511835646,
+        452.6821332100235,
+        100.0
+      ],
+      "measurement_points": [
+        [
+          440.0,
+          100.0,
+          0.0
+        ],
+        [
+          399.8615498298394,
+          71.89475461879874,
+          0.0
+        ],
+        [
+          452.6821332100235,
+          52.669634511835646,
+          0.0
+        ]
+      ],
+      "value": 69.99999999999997,
+      "tolerance": null,
+      "is_orphan": true,
+      "confidence": 0.99,
+      "text": "70°",
+      "source_is_insert": false,
+      "reconstructed_block": "DIM_RECON_ANGULAR_B5",
+      "error": null,
+      "metadata": {
+        "dxf_dimtype": 37,
+        "dimension_base_type": 5,
+        "raw_measurement": 69.99999999999997,
+        "dimension_scale_factor": 1.0,
+        "scaled_measurement": 69.99999999999997,
+        "target_layer": "Dim_Reconstruct_Layer",
+        "output_layer": "Dim_Reconstruct_Layer",
+        "point_roles": [
+          "vertex",
+          "ray_a",
+          "ray_b"
+        ],
+        "association": {
+          "matched": 0,
+          "required": 2,
+          "nearest_distances": [
+            369.70710401829285,
+            414.6854944207945
+          ],
+          "tolerance": 1.0,
+          "constraint": "two_distinct_aligned_rays",
+          "reason": "angular_rays_not_distinct"
+        }
+      },
+      "classification": "angular",
+      "measurement": 69.99999999999997,
+      "native": true
+    },
+    {
+      "source_handles": [
+        "AB"
+      ],
+      "source_entity_type": "DIMENSION",
+      "source_type": "native",
+      "kind": "diameter",
+      "bbox": [
+        311.63138326891226,
+        85.49625794203565,
+        349.44280047176846,
+        113.8417455324971
+      ],
+      "measurement_points": [
+        [
+          311.63138326891226,
+          113.8417455324971,
+          0.0
+        ],
+        [
+          348.36861673108774,
+          86.1582544675029,
+          0.0
+        ]
+      ],
+      "value": 45.99999999999999,
+      "tolerance": null,
+      "is_orphan": true,
+      "confidence": 0.99,
+      "text": "Ø46",
+      "source_is_insert": false,
+      "reconstructed_block": "DIM_RECON_DIAMETER_AB",
+      "error": null,
+      "metadata": {
+        "dxf_dimtype": 35,
+        "dimension_base_type": 3,
+        "raw_measurement": 45.99999999999999,
+        "dimension_scale_factor": 1.0,
+        "scaled_measurement": 45.99999999999999,
+        "target_layer": "Dim_Reconstruct_Layer",
+        "output_layer": "Dim_Reconstruct_Layer",
+        "point_roles": [
+          "edge_a",
+          "edge_b"
+        ],
+        "association": {
+          "matched": 0,
+          "required": 2,
+          "nearest_distances": [
+            null,
+            null
+          ],
+          "tolerance": 1.0,
+          "constraint": "circle_center_radius_and_perimeter",
+          "reason": "radial_geometry_mismatch"
+        }
+      },
+      "classification": "diameter",
+      "measurement": 45.99999999999999,
+      "native": true
+    },
+    {
+      "source_handles": [
+        "92"
+      ],
+      "source_entity_type": "DIMENSION",
+      "source_type": "native",
+      "kind": "linear",
+      "bbox": [
+        99.90321922349692,
+        100.0,
+        140.09678077650307,
+        108.38478854024557
+      ],
+      "measurement_points": [
+        [
+          100.0,
+          100.0,
+          0.0
+        ],
+        [
+          140.0,
+          100.0,
+          0.0
+        ]
+      ],
+      "value": 40.0,
+      "tolerance": {
+        "upper": 0.05,
+        "lower": -0.02,
+        "raw": "DIMSTYLE",
+        "notation": "asymmetric"
+      },
+      "is_orphan": true,
+      "confidence": 0.99,
+      "text": "40",
+      "source_is_insert": false,
+      "reconstructed_block": "DIM_RECON_LINEAR_92",
+      "error": null,
+      "metadata": {
+        "dxf_dimtype": 32,
+        "dimension_base_type": 0,
+        "raw_measurement": 40.0,
+        "dimension_scale_factor": 1.0,
+        "scaled_measurement": 40.0,
+        "target_layer": "Dim_Reconstruct_Layer",
+        "output_layer": "Dim_Reconstruct_Layer",
+        "point_roles": [
+          "start",
+          "end"
+        ],
+        "association": {
+          "matched": 0,
+          "required": 2,
+          "nearest_distances": [
+            79.02531240052139,
+            113.1591799192624
+          ],
+          "tolerance": 1.0,
+          "constraint": "two_endpoints_with_distinct_or_spanning_geometry",
+          "reason": "linear_endpoint_topology_mismatch"
+        }
+      },
+      "classification": "linear",
+      "measurement": 40.0,
+      "native": true
+    },
+    {
+      "source_handles": [
+        "A1"
+      ],
+      "source_entity_type": "DIMENSION",
+      "source_type": "native",
+      "kind": "radius",
+      "bbox": [
+        220.0,
+        100.0,
+        239.80056464621882,
+        112.14530573991246
+      ],
+      "measurement_points": [
+        [
+          220.0,
+          100.0,
+          0.0
+        ],
+        [
+          238.42909696509543,
+          111.07331861056616,
+          0.0
+        ]
+      ],
+      "value": 21.500000000000007,
+      "tolerance": null,
+      "is_orphan": true,
+      "confidence": 0.99,
+      "text": "R21.5",
+      "source_is_insert": false,
+      "reconstructed_block": "DIM_RECON_RADIUS_A1",
+      "error": null,
+      "metadata": {
+        "dxf_dimtype": 36,
+        "dimension_base_type": 4,
+        "raw_measurement": 21.500000000000007,
+        "dimension_scale_factor": 1.0,
+        "scaled_measurement": 21.500000000000007,
+        "target_layer": "Dim_Reconstruct_Layer",
+        "output_layer": "Dim_Reconstruct_Layer",
+        "point_roles": [
+          "center",
+          "edge"
+        ],
+        "association": {
+          "matched": 0,
+          "required": 1,
+          "nearest_distances": [
+            null
+          ],
+          "tolerance": 1.0,
+          "constraint": "circle_center_radius_and_perimeter",
+          "reason": "radial_geometry_mismatch"
+        }
+      },
+      "classification": "radius",
+      "measurement": 21.500000000000007,
+      "native": true
+    }
+  ],
+  "total_entities": 13,
+  "candidate_count": 6,
+  "detected_count": 5,
+  "orphan_count": 5,
+  "reconstructed_count": 5,
+  "skipped_count": 0,
+  "elapsed_seconds": 0.3805221999064088,
+  "warnings": [],
+  "errors": [],
+  "skipped_candidates": [],
+  "audit_path": null,
+  "dimensions": [
+    {
+      "source_handles": [
+        "C5"
+      ],
+      "source_entity_type": "DIMENSION",
+      "source_type": "native",
+      "kind": "ordinate",
+      "bbox": [
+        75.60011494726592,
+        -536.1954847156194,
+        550.0,
+        100.0
+      ],
+      "measurement_points": [
+        [
+          550.0,
+          100.0,
+          0.0
+        ],
+        [
+          506.8900462271379,
+          70.9219690195211,
+          0.0
+        ]
+      ],
+      "value": -43.10995377286213,
+      "tolerance": null,
+      "is_orphan": true,
+      "confidence": 0.99,
+      "text": "-43.1099537729",
+      "source_is_insert": false,
+      "reconstructed_block": "DIM_RECON_ORDINATE_C5",
+      "error": null,
+      "metadata": {
+        "dxf_dimtype": 102,
+        "dimension_base_type": 6,
+        "raw_measurement": -43.10995377286213,
+        "dimension_scale_factor": 1.0,
+        "scaled_measurement": -43.10995377286213,
+        "target_layer": "Dim_Reconstruct_Layer",
+        "output_layer": "Dim_Reconstruct_Layer",
+        "point_roles": [
+          "origin",
+          "feature"
+        ],
+        "association_alternate_points": [
+          [
+            565.2033286455824,
+            50.27215268992218,
+            0.0
+          ]
+        ],
+        "association": {
+          "matched": 0,
+          "required": 1,
+          "nearest_distances": [
+            469.313072799493
+          ],
+          "tolerance": 1.0,
+          "reason": "measurement_point_not_on_geometry"
+        }
+      },
+      "classification": "ordinate",
+      "measurement": -43.10995377286213,
+      "native": true
+    },
+    {
+      "source_handles": [
+        "B5"
+      ],
+      "source_entity_type": "DIMENSION",
+      "source_type": "native",
+      "kind": "angular",
+      "bbox": [
+        399.8615498298394,
+        52.669634511835646,
+        452.6821332100235,
+        100.0
+      ],
+      "measurement_points": [
+        [
+          440.0,
+          100.0,
+          0.0
+        ],
+        [
+          399.8615498298394,
+          71.89475461879874,
+          0.0
+        ],
+        [
+          452.6821332100235,
+          52.669634511835646,
+          0.0
+        ]
+      ],
+      "value": 69.99999999999997,
+      "tolerance": null,
+      "is_orphan": true,
+      "confidence": 0.99,
+      "text": "70°",
+      "source_is_insert": false,
+      "reconstructed_block": "DIM_RECON_ANGULAR_B5",
+      "error": null,
+      "metadata": {
+        "dxf_dimtype": 37,
+        "dimension_base_type": 5,
+        "raw_measurement": 69.99999999999997,
+        "dimension_scale_factor": 1.0,
+        "scaled_measurement": 69.99999999999997,
+        "target_layer": "Dim_Reconstruct_Layer",
+        "output_layer": "Dim_Reconstruct_Layer",
+        "point_roles": [
+          "vertex",
+          "ray_a",
+          "ray_b"
+        ],
+        "association": {
+          "matched": 0,
+          "required": 2,
+          "nearest_distances": [
+            369.70710401829285,
+            414.6854944207945
+          ],
+          "tolerance": 1.0,
+          "constraint": "two_distinct_aligned_rays",
+          "reason": "angular_rays_not_distinct"
+        }
+      },
+      "classification": "angular",
+      "measurement": 69.99999999999997,
+      "native": true
+    },
+    {
+      "source_handles": [
+        "AB"
+      ],
+      "source_entity_type": "DIMENSION",
+      "source_type": "native",
+      "kind": "diameter",
+      "bbox": [
+        311.63138326891226,
+        85.49625794203565,
+        349.44280047176846,
+        113.8417455324971
+      ],
+      "measurement_points": [
+        [
+          311.63138326891226,
+          113.8417455324971,
+          0.0
+        ],
+        [
+          348.36861673108774,
+          86.1582544675029,
+          0.0
+        ]
+      ],
+      "value": 45.99999999999999,
+      "tolerance": null,
+      "is_orphan": true,
+      "confidence": 0.99,
+      "text": "Ø46",
+      "source_is_insert": false,
+      "reconstructed_block": "DIM_RECON_DIAMETER_AB",
+      "error": null,
+      "metadata": {
+        "dxf_dimtype": 35,
+        "dimension_base_type": 3,
+        "raw_measurement": 45.99999999999999,
+        "dimension_scale_factor": 1.0,
+        "scaled_measurement": 45.99999999999999,
+        "target_layer": "Dim_Reconstruct_Layer",
+        "output_layer": "Dim_Reconstruct_Layer",
+        "point_roles": [
+          "edge_a",
+          "edge_b"
+        ],
+        "association": {
+          "matched": 0,
+          "required": 2,
+          "nearest_distances": [
+            null,
+            null
+          ],
+          "tolerance": 1.0,
+          "constraint": "circle_center_radius_and_perimeter",
+          "reason": "radial_geometry_mismatch"
+        }
+      },
+      "classification": "diameter",
+      "measurement": 45.99999999999999,
+      "native": true
+    },
+    {
+      "source_handles": [
+        "92"
+      ],
+      "source_entity_type": "DIMENSION",
+      "source_type": "native",
+      "kind": "linear",
+      "bbox": [
+        99.90321922349692,
+        100.0,
+        140.09678077650307,
+        108.38478854024557
+      ],
+      "measurement_points": [
+        [
+          100.0,
+          100.0,
+          0.0
+        ],
+        [
+          140.0,
+          100.0,
+          0.0
+        ]
+      ],
+      "value": 40.0,
+      "tolerance": {
+        "upper": 0.05,
+        "lower": -0.02,
+        "raw": "DIMSTYLE",
+        "notation": "asymmetric"
+      },
+      "is_orphan": true,
+      "confidence": 0.99,
+      "text": "40",
+      "source_is_insert": false,
+      "reconstructed_block": "DIM_RECON_LINEAR_92",
+      "error": null,
+      "metadata": {
+        "dxf_dimtype": 32,
+        "dimension_base_type": 0,
+        "raw_measurement": 40.0,
+        "dimension_scale_factor": 1.0,
+        "scaled_measurement": 40.0,
+        "target_layer": "Dim_Reconstruct_Layer",
+        "output_layer": "Dim_Reconstruct_Layer",
+        "point_roles": [
+          "start",
+          "end"
+        ],
+        "association": {
+          "matched": 0,
+          "required": 2,
+          "nearest_distances": [
+            79.02531240052139,
+            113.1591799192624
+          ],
+          "tolerance": 1.0,
+          "constraint": "two_endpoints_with_distinct_or_spanning_geometry",
+          "reason": "linear_endpoint_topology_mismatch"
+        }
+      },
+      "classification": "linear",
+      "measurement": 40.0,
+      "native": true
+    },
+    {
+      "source_handles": [
+        "A1"
+      ],
+      "source_entity_type": "DIMENSION",
+      "source_type": "native",
+      "kind": "radius",
+      "bbox": [
+        220.0,
+        100.0,
+        239.80056464621882,
+        112.14530573991246
+      ],
+      "measurement_points": [
+        [
+          220.0,
+          100.0,
+          0.0
+        ],
+        [
+          238.42909696509543,
+          111.07331861056616,
+          0.0
+        ]
+      ],
+      "value": 21.500000000000007,
+      "tolerance": null,
+      "is_orphan": true,
+      "confidence": 0.99,
+      "text": "R21.5",
+      "source_is_insert": false,
+      "reconstructed_block": "DIM_RECON_RADIUS_A1",
+      "error": null,
+      "metadata": {
+        "dxf_dimtype": 36,
+        "dimension_base_type": 4,
+        "raw_measurement": 21.500000000000007,
+        "dimension_scale_factor": 1.0,
+        "scaled_measurement": 21.500000000000007,
+        "target_layer": "Dim_Reconstruct_Layer",
+        "output_layer": "Dim_Reconstruct_Layer",
+        "point_roles": [
+          "center",
+          "edge"
+        ],
+        "association": {
+          "matched": 0,
+          "required": 1,
+          "nearest_distances": [
+            null
+          ],
+          "tolerance": 1.0,
+          "constraint": "circle_center_radius_and_perimeter",
+          "reason": "radial_geometry_mismatch"
+        }
+      },
+      "classification": "radius",
+      "measurement": 21.500000000000007,
+      "native": true
+    }
+  ],
+  "duration_ms": 380.5221999064088
+}
